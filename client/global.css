@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './styles/animations.css';
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 210 12% 5%;
+    --foreground: 0 0% 95%;
+
+    --card: 210 12% 8%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 210 12% 8%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 0 84% 60%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 210 12% 12%;
+    --secondary-foreground: 0 0% 85%;
+
+    --muted: 210 12% 10%;
+    --muted-foreground: 0 0% 60%;
+
+    --accent: 0 84% 60%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 12% 15%;
+    --input: 210 12% 12%;
+    --ring: 0 84% 60%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 210 12% 3%;
+    --sidebar-foreground: 0 0% 85%;
+    --sidebar-primary: 0 84% 60%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 210 12% 8%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 210 12% 12%;
+    --sidebar-ring: 0 84% 60%;
+  }
+
+  .dark {
+    --background: 210 12% 3%;
+    --foreground: 0 0% 98%;
+
+    --card: 210 12% 5%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 210 12% 5%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 84% 60%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 210 12% 8%;
+    --secondary-foreground: 0 0% 90%;
+
+    --muted: 210 12% 6%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 0 84% 60%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 12% 12%;
+    --input: 210 12% 8%;
+    --ring: 0 84% 60%;
+    --sidebar-background: 210 12% 2%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 0 84% 60%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 210 12% 6%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 210 12% 8%;
+    --sidebar-ring: 0 84% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
